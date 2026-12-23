@@ -116,9 +116,9 @@ See the [Customization Guide](./CUSTOMIZATION_GUIDE.md) for editing each file.
 
 ## Deployment
 
-The project is a static Vite site that runs on its own. **It has not been put in a Git repository, pushed or deployed.**
+The project is a static Vite site that runs on its own. Its source is in the public repository https://github.com/boAlikoo/-safhatech-playground (branch `main`), whose root is this `Source-Code` folder. **It has not been deployed.**
 
-1. Create a separate Git repository whose root is this `Source-Code` folder.
+1. Import that repository into Vercel, or another static host.
 2. On Vercel (or any static host), use the Vite preset with:
    - install command `npm ci`;
    - build command `npm run build`;
