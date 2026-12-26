@@ -24,7 +24,7 @@ export default function TrainingSchedule({ schedule, status, timezone, label }) 
         <div className="schedule-intro reveal">
           {label}
           <h2 id="schedule-title">Sessions <span>&amp;</span> hours</h2>
-          <p className="subdued">Pick a day to see what is on. All times are in Beirut time ({timezone}).</p>
+          <p className="subdued">Pick a day to see what is on. All times are in local time ({timezone}).</p>
           <p className="schedule-status"><Status status={status} /></p>
           <dl className="weekly-hours">
             {weeklyHours(schedule).map((group) => (

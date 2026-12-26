@@ -1,5 +1,6 @@
 // Party and group packages, using the master's offers format.
 // Prices are fictional demonstration values. Set `active: false` to hide a package.
+// `variant` picks the ticket colour: 'orange', 'blue' or 'purple'.
 export const offers = [
   {
     id: 'jump-party', title: 'Jump Party',

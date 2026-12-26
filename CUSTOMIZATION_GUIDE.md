@@ -37,7 +37,7 @@ location: 'Beirut, LB',            // shown in the hero eyebrow
 address: 'Corniche El Nahr, Beirut, Lebanon',
 timezone: 'Asia/Beirut',
 hero: { file: 'hero.webp', alt: 'Describe the photo' },
-membership: null,                  // gym field from the master; leave null
+membership: { monthlyPrice: null, currency: 'USD' }, // master field; null price = not shown
 sectionTitles: { facilities: 'Activities', gallery: 'Featured attractions' },
 sections: { facilities: true, schedule: true, offers: true, gallery: true, approach: true, highlights: true },
 ```
@@ -117,7 +117,7 @@ Packages use the master's offer fields in `offers.js`:
   label: 'Ages 4–12 · up to 15 guests',   // coloured tag on the ticket
   price: 220, currency: 'USD',            // leave price out for "Custom quote"
   originalPrice: 260,                     // optional; must be higher than price and is shown crossed out
-  active: true, variant: 'orange',        // 'orange', 'blue' or 'purple'
+  active: true, variant: 'orange',        // 'orange', 'blue' or 'purple' (see OFFER_VARIANTS in src/App.jsx)
   file: 'party-cake.webp', alt: 'Describe the photo',
   inquiry: 'Hello PLAYGROUND, I’d like to book the Jump Party package.',
   starts: '', expires: '',                // optional dates, as in the master

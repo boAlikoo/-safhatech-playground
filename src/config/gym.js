@@ -23,7 +23,7 @@ export const gym = {
     directions: 'https://www.google.com/maps/search/?api=1&query=Corniche+El+Nahr%2C+Beirut',
   },
   inquiry: 'Hello PLAYGROUND, I’d like to book a visit.',
-  membership: null,
+  membership: { monthlyPrice: null, currency: 'USD' }, // Master field; a null price keeps it hidden.
   sectionTitles: { facilities: 'Activities', gallery: 'Featured attractions' },
   sections: {
     facilities: true,

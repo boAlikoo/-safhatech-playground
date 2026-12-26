@@ -44,10 +44,14 @@ function Wave({ className = '' }) {
   );
 }
 
+// Offer card styles this design supports (`variant` in src/data/offers.js → CSS class).
+// The Customization Studio reads these names to offer the same choices in its editor.
+const OFFER_VARIANTS = { orange: 'ticket-orange', blue: 'ticket-blue', purple: 'ticket-purple' };
+
 // A party package shown as a ticket, using the master's offer fields.
 function PackageTicket({ offer, onBook, index }) {
   return (
-    <article className={'ticket ticket-' + (offer.variant || 'orange') + ' reveal-pop'} style={{ '--d': index }}>
+    <article className={'ticket ' + (OFFER_VARIANTS[offer.variant] ?? OFFER_VARIANTS.orange) + ' reveal-pop'} style={{ '--d': index }}>
       <div className="ticket-photo"><Photo image={offer} /></div>
       <div className="ticket-body">
         {offer.label && <p className="ticket-label">{offer.label}</p>}
